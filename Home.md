@@ -8,6 +8,8 @@ Brève présentation du projet et des objectifs.
 ## Collecte des Données
 Description des sources de données et des techniques de collecte.
 
+[More...](wiki/Collecte‐des‐Donnees)
+
 ## Préparation des Données
 Étapes de nettoyage, transformation et enrichissement des données.
 

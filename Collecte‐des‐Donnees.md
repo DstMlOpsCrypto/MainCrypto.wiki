@@ -48,5 +48,17 @@ OHLCVT stands for Open, High, Low, Close, Volume and Trades and represents the f
 - refresh : yes. Bulk mode
 - api : 
 
+### Data provider :   Crypto Compare
+- link : 
+- format : 
+- step : 
+- start date : 
+
+
+### Data provider : yFinance
+
+### BitCoinLab
+price risk metric
+https://researchbitcoin.net/charts/#
 
 

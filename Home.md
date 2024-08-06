@@ -10,6 +10,11 @@ Description des sources de données et des techniques de collecte.
 
 [More...](wiki/Collecte‐des‐Donnees)
 
+## Database et Insertion des Données
+Choix de la base de données et stratégies d'insertion des données.
+
+[More...](wiki/Database-et-insertion-des-donnees)
+
 ## Préparation des Données
 Étapes de nettoyage, transformation et enrichissement des données.
 
@@ -37,4 +42,4 @@ Résumé des résultats et des perspectives futures.
 ## Références
 Liste des ressources et des lectures complémentaires.
 
-N'hésitez pas à me demander si vous avez besoin de plus de détails sur l'une de ces sections !
+N'hésitez pas à me demander si vous avez besoin de plus de détails sur l'une de ces sections !  

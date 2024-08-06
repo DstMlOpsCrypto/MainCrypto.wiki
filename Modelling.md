@@ -36,7 +36,7 @@ La temporalité et l'objectif du projet sont telles que l'analyse de sentiment e
 
 ## Exemples de projets similaires et d'articles scientifiques
 
-[Tableau1](pictures/exemples_modeles.png)
+![Tableau1](pictures/exemples_modeles.png)
 
 [Lien n°1](https://github.com/Ali619/Bitcoin-Price-Prediction-LSTM/blob/master/Bitcoin_Price_Prediction.ipyn)
 [Lien n°2](https://colab.research.google.com/drive/1wWvtA5RC6-is6J8W86wzK52Knr3N1Xbm#scrollTo=mU4B3eNtLpgH)
@@ -47,4 +47,4 @@ La temporalité et l'objectif du projet sont telles que l'analyse de sentiment e
 [Lien n°7](https://management-datascience.org/articles/20456/)
 [Lien n°8](https://www.sciencedirect.com/science/article/pii/S2405918821000027)
 
-[Tableau2](pictures/tableau_variables.png)
+![Tableau2](pictures/tableau_variables.png)
